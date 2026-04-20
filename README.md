@@ -1,5 +1,5 @@
 # 💫 About Me:
-### About Me :
+### About Me : I’m a Backend Developer with a Full Stack mindset, passionate about Cybersecurity and secure systems architecture. I focus on building robust, scalable applications with a deep emphasis on data protection and Identity and Access Management (IAM).
 🔭 I’m currently working on: Building a Personal CRM integrated with AI.
 
 👯 I’m looking to collaborate on: Open-source projects focused on Cloud Security and IAM.
