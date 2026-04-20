@@ -1,6 +1,16 @@
 # 💫 About Me:
-### About Me :<br><br>* 🔭 **I’m currently working on:** Building a **Personal CRM integrated with AI** to streamline relationship management and data insights.<br>* 👯 **I’m looking to collaborate on:** Open-source projects focused on **Cloud Security** and developing **IAM (Identity and Access Management)** tooling with Python.<br>* 🤝 **I’m looking for help with:** Mastering advanced architectural patterns for scalable security frameworks and hybrid cloud integrations.<br>* 🌱 **I’m currently learning:** **NestJS, Microservices, and AWS**, while deepening my expertise as an **Okta Developer**.<br>* 💬 **Ask me about:** **Python, Django**, and how to build robust backends and efficient APIs.<br>* ⚡ **Fun fact:** I can probably explain the Keto diet and my weightlifting routine faster than I can explain a complex regex.
+### About Me :
+🔭 I’m currently working on: Building a Personal CRM integrated with AI.
 
+👯 I’m looking to collaborate on: Open-source projects focused on Cloud Security and IAM.
+
+🤝 I’m looking for help with: Mastering advanced architectural patterns for scalable security frameworks.
+
+🌱 I’m currently learning: NestJS, Microservices, and AWS, while deepening my expertise in Okta.
+
+💬 Ask me about: Python, Django, and building robust backends.
+
+⚡ Fun fact: I can probably explain my keto diet and weightlifting routine faster than a complex regex.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/alejandro-ramirez-urbina-204218241) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aramirezurbina1@gmail.com) 
